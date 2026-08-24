@@ -1,12 +1,31 @@
 # GSoC 2026 Final Report: Chat Moderation and Editing in Jitsi Meet
  
-**Organization:** Jitsi
-**Project Title:** Chat Moderation and Editing  
-**Mentors:** Mihaela Dumitru, Calin
-**Contributor:** Alok Raj
-**Project Repository:**  
+<table>
+  <tr>
+    <td><strong>Organization</strong></td>
+    <td>Jitsi</td>
+  </tr>
+  <tr>
+    <td><strong>Project Title</strong></td>
+    <td><a href="https://github.com/jitsi/gsoc-ideas/blob/master/2026/chat-moderation-editing.md">Chat Moderation and Editing</a></td>
+  </tr>
+  <tr>
+    <td><strong>Mentors</strong></td>
+    <td><a href="https://github.com/mihhu">Mihaela Dumitru</a>, <a href="https://github.com/Calinteodor">Calin Chitu</a></td>
+  </tr>
+  <tr>
+    <td><strong>Contributor</strong></td>
+    <td><a href="https://github.com/Alok-work23"> Alok Raj </a></td>
+  </tr>
+  <tr>
+    <td><strong>Project Repository</strong></td>
+    <td>
+      <a href="https://github.com/jitsi/jitsi-meet">jitsi-meet</a> and
+      <a href="https://github.com/jitsi/lib-jitsi-meet">lib-jitsi-meet</a>
+    </td>
+  </tr>
+</table>
 
----
 
 ## Abstract
 
@@ -16,7 +35,6 @@ Over the course of the project, I implemented six major features across `jitsi-m
 
 The first four features have been implemented and tested, while the final two features are currently implemented and undergoing testing. Together, these changes provide users with greater control over their messages while giving moderators stronger tools for managing conversations during meetings.
 
----
 
 ## Project Overview
 
@@ -28,7 +46,6 @@ The project aimed to improve these areas while maintaining compatibility with Ji
 
 The implementation required changes across the `jitsi-meet` and `lib-jitsi-meet` repositories.
 
----
 
 ## Project Goals
 
@@ -41,143 +58,35 @@ The main goals of the project were:
 5. Introduce **participant muting using shadow banning**.
 6. Add **server-side validation for message retraction**.
 
----
-
-## Implementation
-
-### 1. Message Editing
-
-Message editing allows users to modify messages after they have been sent.
-
-The feature was implemented for both **group and private chats**, with changes across `jitsi-meet` and `lib-jitsi-meet` to support the message lifecycle and synchronization.
-
-**Status:** ✅ Completed and tested
-
----
-
-### 2. Message Retraction
-
-Message retraction allows users to remove messages they have previously sent.
-
-The functionality was implemented for both **group and private chats**, requiring changes to the client-side chat experience as well as the underlying messaging functionality.
-
-**Repositories:**
-
-- `jitsi-meet`
-- `lib-jitsi-meet`
-
-**Status:** ✅ Completed and tested
-
----
-
-### 3. Moderator Message Deletion
-
-Moderator message deletion introduces a dedicated moderation capability that allows authorized moderators to remove messages when necessary.
-
-The feature integrates with the existing Jitsi Meet chat and messaging infrastructure and distinguishes moderator actions from regular user message operations.
-
-**Repositories:**
-
-- `jitsi-meet`
-- `lib-jitsi-meet`
-
-**Status:** ✅ Completed and tested
-
----
-
-### 4. Message Search
-
-Message search makes it easier to find relevant messages in longer conversations.
-
-The feature was implemented for both **web and mobile Jitsi Meet**, allowing users to search through available chat messages instead of manually navigating through the conversation.
-
-**Repository:**
-
-- `jitsi-meet`
-
-**Status:** ✅ Completed and tested
-
----
-
-### 5. Chat Participant Muting Using Shadow Ban
-
-The project also introduced participant muting through a **shadow-ban mechanism**.
-
-With this approach, a muted participant can continue interacting with the chat from their own perspective, while their messages are prevented from being delivered to other participants.
-
-This provides moderators with a less disruptive way to control unwanted chat activity without necessarily removing the participant from the meeting.
-
-**Repositories:**
-
-- `jitsi-meet`
-- `lib-jitsi-meet`
-
-**Status:** 🚧 Implemented — testing ongoing
-
----
-
-### 6. Server-Side Validation for Message Retraction
-
-Message retraction also requires server-side validation to ensure that clients cannot bypass authorization or moderation rules.
-
-For this purpose, I implemented server-side validation using a **Prosody module**. This moves an important part of the validation process to the server and provides a stronger security boundary for message retraction.
-
-**Repository / Component:**
-
-- `jitsi-meet`
-- Prosody module
-
-**Status:** 🚧 Implemented — testing ongoing
-
----
 
 ## Contributions
 
-The project involved contributions across multiple parts of the Jitsi ecosystem.
-
-| Component | Contribution |
-|---|---|
-| `jitsi-meet` | Chat UI, editing, retraction, moderator deletion, search, participant muting |
-| `lib-jitsi-meet` | Messaging functionality and integration for editing, retraction, deletion and muting |
-| Prosody | Server-side validation for message retraction |
-
-Detailed pull requests and implementation references will be listed here:
-
-- **Message Editing:** [PR link]
-- **Message Retraction:** [PR link]
-- **Moderator Message Deletion:** [PR link]
-- **Message Search:** [PR link]
-- **Participant Muting:** [PR link]
-- **Server-Side Retraction Validation:** [PR link]
+| Feature | Repository | Pull Request | Status |
+|---|---|---|---|
+| **Message Editing** | `jitsi-meet` | [PR #17451](https://github.com/jitsi/jitsi-meet/pull/17451) | Approved |
+| **Message Editing** | `lib-jitsi-meet` | [PR #3050](https://github.com/jitsi/lib-jitsi-meet/pull/3050) | Merged |
+| **Message Editing** | `lib-jitsi-meet` | [PR #3078](https://github.com/jitsi/lib-jitsi-meet/pull/3078) | Merged |
+| **Message Retraction** | `jitsi-meet` | [PR #17554](https://github.com/jitsi/jitsi-meet/pull/17554) | Approved |
+| **Message Retraction** | `lib-jitsi-meet` | [PR #3059](https://github.com/jitsi/lib-jitsi-meet/pull/3059) | Merged |
+| **Moderator Message Deletion** | `jitsi-meet` | [PR #17610](https://github.com/jitsi/jitsi-meet/pull/17610) | Review Required|
+| **Moderator Message Deletion** | `lib-jitsi-meet` | [PR #3065](https://github.com/jitsi/lib-jitsi-meet/pull/3065) | Merged |
+| **Message Search** | `jitsi-meet` | [PR #17644](https://github.com/jitsi/jitsi-meet/pull/17644) | Approved |
+| **Chat Participant Muting (Shadow Ban)** | `jitsi-meet` | [PR #17743](https://github.com/jitsi/jitsi-meet/pull/17743) | Ongoing |
+| **Chat Participant Muting (Shadow Ban)** | `lib-jitsi-meet` | [PR #3094](https://github.com/jitsi/lib-jitsi-meet/pull/3094) | Ongoing |
+| **Server-Side Validation for Message Retraction** | `jitsi-meet` | [PR #17744](https://github.com/jitsi/jitsi-meet/pull/17744) | Ongoing |
 
 ---
 
 ## Challenges
 
-One of the main challenges was implementing new chat functionality without disrupting Jitsi Meet's existing real-time messaging behavior.
+One of the key challenges was handling race conditions during message editing. Since chat messages are synchronized in real time, multiple message state updates could arrive in an unexpected order. Ensuring that the edited message state remained consistent required careful handling of the message lifecycle and synchronization logic.
 
-The features required coordination between multiple layers of the system. A change in the user interface alone was not sufficient; the corresponding messaging behavior and, for moderation-sensitive operations, server-side handling also needed to be considered.
+Another issue occurred while implementing moderator message deletion. Initially, after a moderator deleted a message, the message disappeared for the moderator but remained visible to other participants. Debugging this required tracing the message deletion flow across participants and ensuring that the deletion event was correctly propagated to everyone in the conversation.
 
-Another important challenge was ensuring that moderation functionality could not depend solely on client-side restrictions. This led to the implementation of server-side validation for message retraction through Prosody.
+Testing message search on mobile was another challenge. Since I did not have the same testing setup available for the mobile client, my mentor helped validate the implementation and personally tested the mobile functionality. This was especially useful for identifying and verifying behavior that could not be fully reproduced in my development environment.
 
-Testing these features across different chat scenarios also required careful consideration of group chats, private chats, moderators, regular participants, and message synchronization.
+Working through these issues helped me better understand Jitsi Meet's real-time messaging architecture, event synchronization, and the importance of testing features from the perspective of different participants and platforms.
 
----
-
-## Key Achievements
-
-The project resulted in several significant improvements to Jitsi Meet's chat system:
-
-- **Message editing** provides users with greater control over messages they have already sent.
-- **Message retraction** allows users to remove their own messages from conversations.
-- **Moderator deletion** provides moderators with stronger control over chat content.
-- **Message search** improves usability when navigating longer conversations.
-- **Shadow-ban based muting** provides a flexible moderation mechanism for controlling participant messages.
-- **Server-side validation** strengthens the authorization and security of message retraction.
-
-Four of the six major features have been completed and tested, with the remaining two currently in the testing phase.
-
----
 
 ## Impact
 
@@ -187,19 +96,22 @@ For participants, editing, retraction, and search make conversations easier to m
 
 The server-side validation work also strengthens the reliability of moderation-sensitive operations by ensuring that important authorization decisions are not left entirely to the client.
 
----
 
 ## Development Journey and Learnings
 
-Working on Jitsi Meet provided an opportunity to work on a large, mature open-source codebase and understand how its different components interact.
+Working on Jitsi Meet helped me understand how real-time messaging features work across the UI, messaging layer, and server. I learned how features such as editing, retraction, deletion, and moderation need to work consistently for different participants.
 
-Throughout the project, I gained practical experience working with the Jitsi Meet frontend, `lib-jitsi-meet`, real-time messaging flows, and Prosody modules.
+The project significantly improved my debugging skills, especially while solving issues such as race conditions in message editing and message synchronization problems.
 
-A major learning from the project was understanding how a seemingly simple user-facing feature can require changes across multiple layers of a real-time communication system.
+Code reviews and mentor feedback helped me improve my implementation and understand better approaches to handling asynchronous and real-time code.
+I also learned about permission and security checks, such as verifying whether a user is authorized to perform actions like message retraction.
 
-The project also strengthened my skills in debugging existing code, understanding unfamiliar codebases, designing changes that fit existing architecture, testing edge cases, and communicating technical decisions through code reviews and discussions with mentors and the Jitsi community.
+As an additional skill, I gained practical experience with React Native while working on the mobile side of message search.
 
----
+Regular discussions with my mentors and the Jitsi community helped me improve my communication skills and become more comfortable expressing my ideas and asking questions.
+
+Overall, the project strengthened my understanding of real-time systems, debugging, security, communication, code reviews, and open-source development.
+
 
 ## Future Work
 
@@ -210,7 +122,6 @@ The immediate next step is to complete testing for:
 
 Further improvements can include expanding test coverage, addressing edge cases identified during testing, and refining the features based on feedback from the Jitsi community and maintainers.
 
----
 
 ## Conclusion
 
@@ -220,25 +131,15 @@ The project resulted in six major feature implementations covering message manag
 
 Beyond the individual features, the project provided valuable experience in contributing to a large open-source communication platform and working across multiple layers of its architecture.
 
----
 
 ## Acknowledgements
 
-I would like to sincerely thank my mentors, **Mihaela Dumitru** and **Calin**, for their continuous guidance, feedback, and support throughout the project.
+I would like to sincerely thank my mentors, Mihaela Dumitru and Calin Chitu, for their continuous guidance, feedback, and support throughout the project. They were always available whenever I needed help, whether it was discussing an idea, solving a technical issue, or getting feedback on my work. We had a really good time working together, and I am genuinely grateful to have had mentors who were always ready to help and support me.
 
-I am grateful to the **Jitsi community** for providing an open and welcoming environment for contribution, discussion, and collaboration.
+I am also grateful to the Jitsi community for providing such an open and welcoming environment for contribution, discussion, and collaboration.
 
-Finally, I would like to thank **Google Summer of Code** for providing this opportunity to contribute to open-source software, work with experienced mentors, and grow through real-world development.
+Finally, I would like to thank Google Summer of Code for giving me the opportunity to contribute to open-source software, work with experienced mentors, and grow through real-world development.
 
----
 
-## Links
-
-- **Project Repository:** [Add link]
-- **Jitsi Meet:** [Add link]
-- **lib-jitsi-meet:** [Add link]
-- **Project Proposal:** [Add link]
-- **Pull Requests:** [Add links]
-- **Demo / Screenshots:** [Add links]
 
 
