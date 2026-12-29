@@ -63,14 +63,14 @@ The main goals of the project were:
 
 | Feature | Repository | Pull Request | Status |
 |---|---|---|---|
-| **Message Editing** | `jitsi-meet` | [PR #17451](https://github.com/jitsi/jitsi-meet/pull/17451) | Approved |
+| **Message Editing** | `jitsi-meet` | [PR #17451](https://github.com/jitsi/jitsi-meet/pull/17451) | Merged |
 | **Message Editing** | `lib-jitsi-meet` | [PR #3050](https://github.com/jitsi/lib-jitsi-meet/pull/3050) | Merged |
 | **Message Editing** | `lib-jitsi-meet` | [PR #3078](https://github.com/jitsi/lib-jitsi-meet/pull/3078) | Merged |
-| **Message Retraction** | `jitsi-meet` | [PR #17554](https://github.com/jitsi/jitsi-meet/pull/17554) | Approved |
+| **Message Retraction** | `jitsi-meet` | [PR #17554](https://github.com/jitsi/jitsi-meet/pull/17554) | Merged |
 | **Message Retraction** | `lib-jitsi-meet` | [PR #3059](https://github.com/jitsi/lib-jitsi-meet/pull/3059) | Merged |
-| **Moderator Message Deletion** | `jitsi-meet` | [PR #17610](https://github.com/jitsi/jitsi-meet/pull/17610) | Review Required|
+| **Moderator Message Deletion** | `jitsi-meet` | [PR #17610](https://github.com/jitsi/jitsi-meet/pull/17610) | Merged |
 | **Moderator Message Deletion** | `lib-jitsi-meet` | [PR #3065](https://github.com/jitsi/lib-jitsi-meet/pull/3065) | Merged |
-| **Message Search** | `jitsi-meet` | [PR #17644](https://github.com/jitsi/jitsi-meet/pull/17644) | Approved |
+| **Message Search** | `jitsi-meet` | [PR #17644](https://github.com/jitsi/jitsi-meet/pull/17644) | Merged |
 | **Chat Participant Muting (Shadow Ban)** | `jitsi-meet` | [PR #17743](https://github.com/jitsi/jitsi-meet/pull/17743) | Ongoing |
 | **Chat Participant Muting (Shadow Ban)** | `lib-jitsi-meet` | [PR #3094](https://github.com/jitsi/lib-jitsi-meet/pull/3094) | Ongoing |
 | **Server-Side Validation for Message Retraction** | `jitsi-meet` | [PR #17744](https://github.com/jitsi/jitsi-meet/pull/17744) | Ongoing |
